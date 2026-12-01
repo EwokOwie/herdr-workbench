@@ -1,0 +1,32 @@
+{
+  "nvim": {
+    "base": "https://github.com/ChmaraX/herdr-nvim/releases/download/v1.3.1/",
+    "archive": "herdr-nvim-app-{target}",
+    "mod_path": "herdr-app/mods",
+    "sha256": {
+      "x86_64-unknown-linux-gnu": "561b97ab8299f9c27cc5e71445966075950d2327950208be5e659bf426aa10cf",
+      "aarch64-unknown-linux-gnu": "5b043b510c10d3f868885547e8a5bff6cea9e31694e0f3fdeef47b1e32cf5720",
+      "aarch64-apple-darwin": "8789767c97dcaec15e040e78ad92703bc5a8b6083318f60b5f05e25356143880"
+    }
+  },
+  "gitview": {
+    "base": "https://github.com/ChmaraX/herdr-gitview/releases/download/v0.6.0/",
+    "archive": "herdr-gitview-app-{target}",
+    "mod_path": "herdr-app/mods",
+    "sha256": {
+      "x86_64-unknown-linux-gnu": "0a641c8c2e9270daa0e5917e7509e3b343fe2f6ad02b06af1730632d2548269f",
+      "aarch64-unknown-linux-gnu": "14a10da5b25595b542b86a7b2d7a5125cf8f21288ac2ac63dcaa9d6272f03b03",
+      "aarch64-apple-darwin": "6cb6617616aebd4916180921771463cfe2f1056658a95d08225541fe5dc7ae9b"
+    }
+  },
+  "ranch": {
+    "url": "https://codeload.github.com/jslowack/herdr-ranch/tar.gz/999eb3e81c239a0db57729ade3c9c558a90b0798",
+    "archive": "herdr-ranch-999eb3e81c239a0db57729ade3c9c558a90b0798",
+    "sha256": "5f345ae96d30fce6a9fe5809ba3af39f87a1bbc4a20764ec54e6e6e59a66726a"
+  },
+  "powertools": {
+    "url": "https://codeload.github.com/stefanoginella/herdr-powertools/tar.gz/8e617533991ad1e653fdf5f1870379969bc1046c",
+    "archive": "herdr-powertools-8e617533991ad1e653fdf5f1870379969bc1046c",
+    "sha256": "b2b2f34f2407b24daf41bd4670e86c25ab43e2bbcb648e4039f50e3c3d7cb577"
+  }
+}

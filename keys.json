@@ -1,0 +1,14 @@
+{
+  "linux": {
+    "ctrl-alt-e": "herdr-nvim.pick",
+    "ctrl-alt-g": "mod.open:gitview-sidebar",
+    "ctrl-alt-o": "mod.open:go-to-file",
+    "ctrl-alt-r": "mod.open:herdr-ranch-prs"
+  },
+  "macos": {
+    "cmd-alt-e": "herdr-nvim.pick",
+    "cmd-alt-g": "mod.open:gitview-sidebar",
+    "cmd-alt-o": "mod.open:go-to-file",
+    "cmd-alt-r": "mod.open:herdr-ranch-prs"
+  }
+}
